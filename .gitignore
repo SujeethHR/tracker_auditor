@@ -1,0 +1,38 @@
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Trackers and generated reports (may contain study data); samples/ stays tracked
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.docx
+!samples/*.xlsx
+
+# Office lock files
+~$*
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
